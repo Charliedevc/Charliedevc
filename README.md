@@ -45,19 +45,20 @@ My background includes building Python applications, validating computerized sys
 
 ## 🚀 Featured Projects
 
-| Project                     | Description                                                                                               | Technology                 |
-| --------------------------- | --------------------------------------------------------------------------------------------------------- | -------------------------- |
-| **AutoGMP DocGen**          | Generates standardized validation protocols and Word documents from structured user inputs                | Python, Flask, python-docx |
-| **CleanTrack**              | Calibration-management application for tracking equipment, status, due dates, and history                 | Python, Flask, SQLite      |
-| **QMS Mini**                | Quality-event tracking system with workflows, issue management, and audit-log functionality               | Python, Flask, SQLAlchemy  |
-| **DashRx**                  | Medication tracking and CSV analytics dashboard                                                           | Python, Flask, Pandas      |
-| **ECQ Portfolio Dashboard** | Interactive dashboard for tracking project deliverables, milestones, ownership, workload, and bottlenecks | Power BI, DAX, Excel       |
+| Project                            | Description                                                                                                      | Technology                 |
+| ---------------------------------- | ---------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| **AutoGMP DocGen**                 | Generates standardized validation protocols and Word documents from structured user inputs                       | Python, Flask, python-docx |
+| **CleanTrack**                     | Calibration-management application for tracking equipment, status, due dates, and historical records             | Python, Flask, SQLite      |
+| **QMS Mini**                       | Quality-event tracking system with issue workflows and audit-log functionality                                   | Python, Flask, SQLAlchemy  |
+| **ECQ Portfolio Dashboard**        | Interactive dashboard for tracking project deliverables, milestones, ownership, workload, and bottlenecks        | Power BI, DAX, Excel       |
+| **Supply Chain Inventory Tracker** | Inventory and order-tracking application with product management, stock updates, reporting, and low-stock alerts | Python                     |
+| **DashRx**                         | Medication-tracking application with CSV uploads and data analytics                                              | Python, Flask, Pandas      |
 
 ## 🏆 Credentials
 
 * Certified Six Sigma Black Belt
 * Good Clinical Practice Certification
-* Bachelor of Science in Computer Science 
+* Bachelor of Science in Computer Science
 * Associate Degree in Information Technology
 
 ## 🔭 Current Interests
@@ -69,9 +70,8 @@ My background includes building Python applications, validating computerized sys
 * Data engineering and analytics
 * SaaS platforms and system integrations
 * Compliance technology
+* Supply chain and operational systems
 * Process and workflow automation
-
-## 🤝 Connect With Me
 
 ---
 
