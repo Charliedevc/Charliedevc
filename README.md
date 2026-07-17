@@ -1,34 +1,78 @@
 # Charles Kwena 👋
 
-**Validation Engineer | Python Dev | Systems Thinker**
+**Technology Professional | Software Developer | CSV & Systems Engineer**
 
-🚀 Turning complex problems into simple apps.
+I work at the intersection of **software development, IT systems, data, automation, artificial intelligence, and regulated technology**.
 
-- 🛠️ Building automation tools for quality, compliance, and data
-- 🧪 Experienced in GMP, 21 CFR Part 11, and pharma systems
-- 🏆 Six Sigma Black Belt | Python Dev-in-Progress
-- 💡 Portfolio: 4+ web apps (CRUD, audit trail, doc generator, dashboards)
+My background includes building Python applications, validating computerized systems, supporting enterprise platforms, analyzing technical processes, and creating tools that improve how teams manage data, documentation, compliance, and operations.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/charles-k-a198b9137/)
+## 💻 What I Do
+
+* Build Python and Flask applications
+* Automate technical and business processes
+* Validate and support computerized systems
+* Develop dashboards and reporting tools
+* Work with databases, APIs, and structured data
+* Support enterprise applications and IT infrastructure
+* Explore AI-powered tools and workflow automation
+* Turn complex processes into practical software solutions
+
+## 🧠 Areas of Experience
+
+### Software Development
+
+`Python` `Flask` `SQL` `SQLite` `SQLAlchemy` `Pandas` `HTML` `CSS`
+
+### Data and Analytics
+
+`Power BI` `DAX` `Microsoft Excel` `Data Visualization` `Dashboard Development`
+
+### IT and Systems
+
+`Windows Systems` `User Access` `Role-Based Permissions` `Remote Workstations` `Network Shares` `Backup and Recovery` `System Configuration`
+
+### Computer System Validation
+
+`CSV` `SDLC` `GAMP 5` `IQ/OQ/PQ` `Risk Assessment` `Traceability` `System Release` `Audit Readiness`
+
+### Quality and Compliance
+
+`GxP` `GMP` `21 CFR Part 11` `ALCOA+` `Data Integrity` `Deviation Management` `CAPA`
+
+### AI and Automation
+
+`Generative AI` `OpenAI API` `Workflow Automation` `Document Automation` `AI-Assisted Tools`
+
+## 🚀 Featured Projects
+
+| Project                     | Description                                                                                               | Technology                 |
+| --------------------------- | --------------------------------------------------------------------------------------------------------- | -------------------------- |
+| **AutoGMP DocGen**          | Generates standardized validation protocols and Word documents from structured user inputs                | Python, Flask, python-docx |
+| **CleanTrack**              | Calibration-management application for tracking equipment, status, due dates, and history                 | Python, Flask, SQLite      |
+| **QMS Mini**                | Quality-event tracking system with workflows, issue management, and audit-log functionality               | Python, Flask, SQLAlchemy  |
+| **DashRx**                  | Medication tracking and CSV analytics dashboard                                                           | Python, Flask, Pandas      |
+| **ECQ Portfolio Dashboard** | Interactive dashboard for tracking project deliverables, milestones, ownership, workload, and bottlenecks | Power BI, DAX, Excel       |
+
+## 🏆 Credentials
+
+* Certified Six Sigma Black Belt
+* Good Clinical Practice Certification
+* Bachelor of Science in Computer Science 
+* Associate Degree in Information Technology
+
+## 🔭 Current Interests
+
+* Full-stack application development
+* Artificial intelligence and AI-assisted systems
+* Cloud and enterprise technology
+* Cybersecurity and access governance
+* Data engineering and analytics
+* SaaS platforms and system integrations
+* Compliance technology
+* Process and workflow automation
+
+## 🤝 Connect With Me
 
 ---
 
-## 🔥 Featured Projects
-
-| Project        | Description                                   | Stack              |
-| -------------- | --------------------------------------------- | ------------------ |
-| **CleanTrack**     | Calibration tracker for GMP facilities        | Flask, SQLite      |
-| **DashRx**         | Med tracker & CSV dashboard                   | Flask, Pandas      |
-| **QMS Mini**       | Issue tracker + audit trail for quality teams | Flask, SQLAlchemy  |
-| **AutoGMP DocGen** | Instant protocol/docx generator from form     | Flask, python-docx |
-
----
-
-## 🏆 What I’m About
-
-- Making QA/validation less boring (and less paperwork)
-- Turning processes into code
-- Helping orgs go digital the smart way
-
-*Always open to contract or remote work!*
-
+*Building technology that solves problems, improves processes, and works in the real world.*
