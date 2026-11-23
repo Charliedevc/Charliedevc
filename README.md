@@ -56,9 +56,8 @@ Across these projects, I emphasize:
 ## 🏆 Credentials and Education
 
 - **Certified Six Sigma Black Belt**
-- **CompTIA Security+**
 - **Good Clinical Practice (GCP) Certification**
-- **B.S. Computer Science candidate**, Southern New Hampshire University
+- **B.S. Computer Science**, Southern New Hampshire University
 - **Associate Degree in Information Technology**
 
 ## 🔭 Current Focus
