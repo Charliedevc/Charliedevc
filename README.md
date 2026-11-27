@@ -40,6 +40,29 @@ My background combines hands-on software development with computerized system va
 | **[AutoGMP DocGen](https://github.com/Charliedevc/autogmp-docgen)** | Web-based generation of standardized validation protocol documents from structured inputs. | Python, Flask, python-docx |
 | **[QMS Mini](https://github.com/Charliedevc/QMS_Mini)** | Lightweight quality-event tracking, persistent records, issue statuses, and audit-style history. | Python, Flask, SQLite |
 
+## Additional projects
+
+| Project | Scope | Stack |
+| --- | --- | --- |
+| [CleanTrack](https://github.com/Charliedevc/cleantrack) | Equipment calibration scheduling and tracking prototype; not formally validated. | Python, Flask, SQLite |
+| [DashRx](https://github.com/Charliedevc/dashrx) | CSV upload, preview and download application with a sample medication tracking view. | Python, Flask, Pandas |
+| [Supply-chain](https://github.com/Charliedevc/Supply-chain) | Early inventory-tracking pseudocode, predecessor to SupplyOps. | Pseudocode |
+
+## Academic portfolio
+
+- [CS-210 Corner Grocer](https://github.com/Charliedevc/CS210-Corner-Grocer)
+- [CS-230 Operating Platforms](https://github.com/Charliedevc/CS-230-Operating-Platforms)
+- [CS-250 Sprint Review and Retrospective](https://github.com/Charliedevc/CS-250-Sprint-Review-Retrospective)
+- [CS-255 System Analysis and Design](https://github.com/Charliedevc/CS-255-System-Analysis-and-Design)
+
+## Current development projects
+
+- **Narçi Artist Platform:** Next.js music catalog and artist experience.
+- **HomeLab:** Architecture and planning for local AI, media and home infrastructure.
+- **Windows systems tooling:** PowerShell diagnostics, recovery, logging and file organization.
+
+These development projects are not yet published on this GitHub account.
+
 > **Project scope:** These repositories include portfolio demonstrations and development prototypes. They should not be interpreted as production-certified, formally validated, or approved for use in regulated operations. Public portfolio datasets and examples are synthetic or sanitized.
 
 ## 🔍 Engineering Approach
@@ -57,7 +80,7 @@ Across these projects, I emphasize:
 
 - **Certified Six Sigma Black Belt**
 - **Good Clinical Practice (GCP) Certification**
-- **B.S. Computer Science**, Southern New Hampshire University
+- **B.S. Computer Science studies**, Southern New Hampshire University
 - **Associate Degree in Information Technology**
 
 ## 🔭 Current Focus
