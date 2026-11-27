@@ -31,7 +31,7 @@ My background combines hands-on software development with computerized system va
 
 | Project | What It Demonstrates | Stack |
 | --- | --- | --- |
-| **[MacanOS](https://github.com/Charliedevc/MacanOS)** | Open-source, dual-display automotive infotainment prototype with independent/shared/unified layouts, navigation, simulated telemetry, display coordination, and desktop testing. **v0.7 desktop prototype; vehicle hardware integration remains unverified.** | C++17, Qt 6, QML, Python, CMake, Linux |
+| **[MacanOS](https://github.com/Charliedevc/MacanOS)** | Open-source, dual-display automotive infotainment prototype with independent/shared/unified layouts, navigation, simulated telemetry, display coordination, and desktop testing. **[v0.7.1 desktop development branch](https://github.com/Charliedevc/MacanOS/tree/macanos/v0.7); vehicle hardware integration remains unverified.** | C++17, Qt 6, QML, Python, CMake, Linux |
 | **[AssureAI](https://github.com/Charliedevc/AssureAI)** | AI assurance and controlled-document RAG, with approved-version retrieval, source-linked answers, evaluations, human review, audit history, and risk/change controls. | Python, FastAPI, PostgreSQL, pgvector, OpenAI API, Docker |
 | **[AccessFlow](https://github.com/Charliedevc/AccessFlow)** | Simulated enterprise identity governance with onboarding/offboarding, manager approvals, temporary access, RBAC, access certification, and auditability. | Python, FastAPI, React, PostgreSQL, JWT, Docker |
 | **[SupplyOps](https://github.com/Charliedevc/SupplyOps)** | Inventory and purchasing platform featuring suppliers, purchase orders, receiving, stock history, reorder forecasting, authenticated APIs, dashboards, and CI. | Python, FastAPI, PostgreSQL, Docker, GitHub Actions |
@@ -55,13 +55,14 @@ My background combines hands-on software development with computerized system va
 - [CS-250 Sprint Review and Retrospective](https://github.com/Charliedevc/CS-250-Sprint-Review-Retrospective)
 - [CS-255 System Analysis and Design](https://github.com/Charliedevc/CS-255-System-Analysis-and-Design)
 
-## Current development projects
+## Additional public development projects
 
-- **Narçi Artist Platform:** Next.js music catalog and artist experience.
-- **HomeLab:** Architecture and planning for local AI, media and home infrastructure.
-- **Windows systems tooling:** PowerShell diagnostics, recovery, logging and file organization.
+- **[Artist-Profile (Son'Ye Artist Profile)](https://github.com/Charliedevc/Artist-Profile):** Next.js and TypeScript artist platform with responsive release pages and a persistent player. The portfolio snapshot passed lint, type checking, seven playback-queue tests and a production build. Approved audio previews and Safari playback remain to be verified.
+- **[HomeLab](https://github.com/Charliedevc/HomeLab):** Local-first AI, media and infrastructure architecture roadmap. Hardware deployment is not yet implemented.
 
-These development projects are not yet published on this GitHub account.
+## Current development focus
+
+- Digital operations, document classification, storage planning and Windows systems tooling; cross-platform verification is ongoing.
 
 > **Project scope:** These repositories include portfolio demonstrations and development prototypes. They should not be interpreted as production-certified, formally validated, or approved for use in regulated operations. Public portfolio datasets and examples are synthetic or sanitized.
 
